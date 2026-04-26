@@ -142,9 +142,9 @@ Project Gaja-Saviya introduces a **multi-layered intelligent system** combining:
 | Member | Name | Component | Technology | Branch |
 |--------|------|-----------|------------|--------|
 | **Member 01 (Leader)** | Saisuhani Leslinihal | Cross-Modal Sensor Fusion | Python, Flask, SQLite | `member-01-fusion` |
-| **Member 02** | — | Bio-Acoustic Behavior Analyst | Python, Librosa, CNN, TensorFlow | `member-02-acoustic` |
-| **Member 03** | — | Intelligent Fence Signal Interpreter | Python, LSTM, TensorFlow | `member-03-fence` |
-| **Member 04** | — | Dynamic Safe-Routing & Trust Platform | React Native, OpenStreetMap | `member-04-mobile` |
+| **Member 02** | Wijesooriya W.M.R.A.B | Bio-Acoustic Behavior Analyst | Python, Librosa, CNN, TensorFlow | `member-02-acoustic` |
+| **Member 03** | Dhananjaya A.G.G | Intelligent Fence Signal Interpreter | Python, LSTM, TensorFlow | `member-03-fence` |
+| **Member 04** | Gunathilake D.R.G.L | Dynamic Safe-Routing & Trust Platform | React Native, OpenStreetMap | `member-04-mobile` |
 
 ---
 
